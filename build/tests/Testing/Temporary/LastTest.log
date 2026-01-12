@@ -1,0 +1,1083 @@
+Start testing: Jan 05 00:14 MSK
+----------------------------------------------------------
+1/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <00-63 1E-6D 01-00 00-00 70-3C 3D-09 00-00 00-00 C0-01 00-00 00-00 00-00 00-75 B4-07 02-00 00-00 01-00 00-00 01-00 00-00 00-00 00-00 00-00 00-00>
+1/40 Test: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <00-63 1E-6D 01-00 00-00 70-3C 3D-09 00-00 00-00 C0-01 00-00 00-00 00-00 00-75 B4-07 02-00 00-00 01-00 00-00 01-00 00-00 00-00 00-00 00-00 00-00>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Encoding/0" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <00-63 1E-6D 01-00 00-00 70-3C 3D-09 00-00 00-00 C0-01 00-00 00-00 00-00 00-75 B4-07 02-00 00-00 01-00 00-00 01-00 00-00 00-00 00-00 00-00 00-00>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Encoding/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Encoding/0
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Encoding/0 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <00-63 1E-6D 01-00 00-00 70-3C 3D-09 00-00 00-00 C0-01 00-00 00-00 00-00 00-75 B4-07 02-00 00-00 01-00 00-00 01-00 00-00 00-00 00-00 00-00 00-00>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <00-63 1E-6D 01-00 00-00 70-3C 3D-09 00-00 00-00 C0-01 00-00 00-00 00-00 00-75 B4-07 02-00 00-00 01-00 00-00 01-00 00-00 00-00 00-00 00-00 00-00>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <48-65 6C-6C 6F-00 00-00 01-00 00-00 00-00 00-00 00-00 5B-03 01-00 00-05 53-47 56-73 62-47 38-3D 00-00 00-00 00-00 00-00 E0-62 1E-6D 01-00 00-08>
+2/40 Test: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <48-65 6C-6C 6F-00 00-00 01-00 00-00 00-00 00-00 00-00 5B-03 01-00 00-05 53-47 56-73 62-47 38-3D 00-00 00-00 00-00 00-00 E0-62 1E-6D 01-00 00-08>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Encoding/1" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <48-65 6C-6C 6F-00 00-00 01-00 00-00 00-00 00-00 00-00 5B-03 01-00 00-05 53-47 56-73 62-47 38-3D 00-00 00-00 00-00 00-00 E0-62 1E-6D 01-00 00-08>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Encoding/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Encoding/1
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Encoding/1 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <48-65 6C-6C 6F-00 00-00 01-00 00-00 00-00 00-00 00-00 5B-03 01-00 00-05 53-47 56-73 62-47 38-3D 00-00 00-00 00-00 00-00 E0-62 1E-6D 01-00 00-08>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <48-65 6C-6C 6F-00 00-00 01-00 00-00 00-00 00-00 00-00 5B-03 01-00 00-05 53-47 56-73 62-47 38-3D 00-00 00-00 00-00 00-00 E0-62 1E-6D 01-00 00-08>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <48-65 6C-6C 6F-0A 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-06 53-47 56-73 62-47 38-4B 00-08 5B-03 01-00 00-00 00-00 00-00 00-00 00-08>
+3/40 Test: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <48-65 6C-6C 6F-0A 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-06 53-47 56-73 62-47 38-4B 00-08 5B-03 01-00 00-00 00-00 00-00 00-00 00-08>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Encoding/2" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <48-65 6C-6C 6F-0A 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-06 53-47 56-73 62-47 38-4B 00-08 5B-03 01-00 00-00 00-00 00-00 00-00 00-08>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Encoding/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Encoding/2
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Encoding/2 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <48-65 6C-6C 6F-0A 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-06 53-47 56-73 62-47 38-4B 00-08 5B-03 01-00 00-00 00-00 00-00 00-00 00-08>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <48-65 6C-6C 6F-0A 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-06 53-47 56-73 62-47 38-4B 00-08 5B-03 01-00 00-00 00-00 00-00 00-00 00-08>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 00-00 00-00 04-00 07-1F 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-3D 00-00 5B-03 01-00 00-10>
+4/40 Test: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 00-00 00-00 04-00 07-1F 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-3D 00-00 5B-03 01-00 00-10>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Encoding/3" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 00-00 00-00 04-00 07-1F 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-3D 00-00 5B-03 01-00 00-10>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Encoding/3
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Encoding/3
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Encoding/3 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 00-00 00-00 04-00 07-1F 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-3D 00-00 5B-03 01-00 00-10>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 00-00 00-00 04-00 07-1F 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-3D 00-00 5B-03 01-00 00-10>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <70-FA DE-02 01-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 30-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>
+5/40 Test: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <70-FA DE-02 01-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 30-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Encoding/4" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <70-FA DE-02 01-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 30-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Encoding/4
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Encoding/4
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Encoding/4 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <70-FA DE-02 01-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 30-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <70-FA DE-02 01-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 30-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <30-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 00-00 00-9A 0C-00 00-00 34-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>
+6/40 Test: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <30-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 00-00 00-9A 0C-00 00-00 34-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Encoding/5" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <30-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 00-00 00-9A 0C-00 00-00 34-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Encoding/5
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Encoding/5
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Encoding/5 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <30-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 00-00 00-9A 0C-00 00-00 34-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <30-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 00-00 00-9A 0C-00 00-00 34-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <50-01 DF-02 01-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 90-02 DF-02 01-00 00-00 68-01 00-00 00-00 00-00 70-01 00-00 00-00 00-80>
+7/40 Test: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <50-01 DF-02 01-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 90-02 DF-02 01-00 00-00 68-01 00-00 00-00 00-00 70-01 00-00 00-00 00-80>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Encoding/6" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <50-01 DF-02 01-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 90-02 DF-02 01-00 00-00 68-01 00-00 00-00 00-00 70-01 00-00 00-00 00-80>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Encoding/6
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Encoding/6
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Encoding/6 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <50-01 DF-02 01-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 90-02 DF-02 01-00 00-00 68-01 00-00 00-00 00-00 70-01 00-00 00-00 00-80>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <50-01 DF-02 01-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 90-02 DF-02 01-00 00-00 68-01 00-00 00-00 00-00 70-01 00-00 00-00 00-80>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-00 3D-40 B9-9A 01-00 00-00 01-00 00-00 00-00 00-07 62-47 6C-6E 61-48 51-67 64-77 3D-3D 00-00 00-00 00-00 00-00 00-00 00-0C>
+8/40 Test: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-00 3D-40 B9-9A 01-00 00-00 01-00 00-00 00-00 00-07 62-47 6C-6E 61-48 51-67 64-77 3D-3D 00-00 00-00 00-00 00-00 00-00 00-0C>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Encoding/7" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-00 3D-40 B9-9A 01-00 00-00 01-00 00-00 00-00 00-07 62-47 6C-6E 61-48 51-67 64-77 3D-3D 00-00 00-00 00-00 00-00 00-00 00-0C>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Encoding/7
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Encoding/7
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Encoding/7 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-00 3D-40 B9-9A 01-00 00-00 01-00 00-00 00-00 00-07 62-47 6C-6E 61-48 51-67 64-77 3D-3D 00-00 00-00 00-00 00-00 00-00 00-0C>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-00 3D-40 B9-9A 01-00 00-00 01-00 00-00 00-00 00-07 62-47 6C-6E 61-48 51-67 64-77 3D-3D 00-00 00-00 00-00 00-00 00-00 00-0C>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-6F 00-00 00-00 00-00 00-00 A8-61 1E-6D 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-3D 00-AC 2D-79 0B-00 00-00 00-00 00-0C>
+9/40 Test: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-6F 00-00 00-00 00-00 00-00 A8-61 1E-6D 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-3D 00-AC 2D-79 0B-00 00-00 00-00 00-0C>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Encoding/8" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-6F 00-00 00-00 00-00 00-00 A8-61 1E-6D 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-3D 00-AC 2D-79 0B-00 00-00 00-00 00-0C>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Encoding/8
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Encoding/8
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Encoding/8 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-6F 00-00 00-00 00-00 00-00 A8-61 1E-6D 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-3D 00-AC 2D-79 0B-00 00-00 00-00 00-0C>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-6F 00-00 00-00 00-00 00-00 A8-61 1E-6D 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-3D 00-AC 2D-79 0B-00 00-00 00-00 00-0C>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 3A-C2 02-00 00-00 B0-60 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 E8-60 1E-6D 01-00 00-0C>
+10/40 Test: Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 3A-C2 02-00 00-00 B0-60 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 E8-60 1E-6D 01-00 00-0C>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Encoding/9" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 3A-C2 02-00 00-00 B0-60 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 E8-60 1E-6D 01-00 00-0C>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Encoding/9
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Encoding/9
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Encoding/9 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 3A-C2 02-00 00-00 B0-60 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 E8-60 1E-6D 01-00 00-0C>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Encoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 3A-C2 02-00 00-00 B0-60 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 E8-60 1E-6D 01-00 00-0C>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <00-00 00-00 00-00 00-00 D0-EE DE-02 01-00 00-00 C8-09 00-6D 08-00 00-00 00-F0 DE-02 01-00 00-00 22-00 00-00 00-00 00-00 ED-02 00-00 00-00 00-00>
+11/40 Test: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <00-00 00-00 00-00 00-00 D0-EE DE-02 01-00 00-00 C8-09 00-6D 08-00 00-00 00-F0 DE-02 01-00 00-00 22-00 00-00 00-00 00-00 ED-02 00-00 00-00 00-00>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Decoding/0" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <00-00 00-00 00-00 00-00 D0-EE DE-02 01-00 00-00 C8-09 00-6D 08-00 00-00 00-F0 DE-02 01-00 00-00 22-00 00-00 00-00 00-00 ED-02 00-00 00-00 00-00>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Decoding/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Decoding/0
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Decoding/0 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <00-00 00-00 00-00 00-00 D0-EE DE-02 01-00 00-00 C8-09 00-6D 08-00 00-00 00-F0 DE-02 01-00 00-00 22-00 00-00 00-00 00-00 ED-02 00-00 00-00 00-00>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <00-00 00-00 00-00 00-00 D0-EE DE-02 01-00 00-00 C8-09 00-6D 08-00 00-00 00-F0 DE-02 01-00 00-00 22-00 00-00 00-00 00-00 ED-02 00-00 00-00 00-00>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <48-65 6C-6C 6F-00 00-00 C8-09 00-6D 08-00 00-00 0A-00 00-00 00-00 00-05 53-47 56-73 62-47 38-3D 00-09 00-6D 08-00 00-00 80-62 1E-6D 01-00 00-08>
+12/40 Test: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <48-65 6C-6C 6F-00 00-00 C8-09 00-6D 08-00 00-00 0A-00 00-00 00-00 00-05 53-47 56-73 62-47 38-3D 00-09 00-6D 08-00 00-00 80-62 1E-6D 01-00 00-08>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Decoding/1" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <48-65 6C-6C 6F-00 00-00 C8-09 00-6D 08-00 00-00 0A-00 00-00 00-00 00-05 53-47 56-73 62-47 38-3D 00-09 00-6D 08-00 00-00 80-62 1E-6D 01-00 00-08>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Decoding/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Decoding/1
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Decoding/1 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <48-65 6C-6C 6F-00 00-00 C8-09 00-6D 08-00 00-00 0A-00 00-00 00-00 00-05 53-47 56-73 62-47 38-3D 00-09 00-6D 08-00 00-00 80-62 1E-6D 01-00 00-08>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <48-65 6C-6C 6F-00 00-00 C8-09 00-6D 08-00 00-00 0A-00 00-00 00-00 00-05 53-47 56-73 62-47 38-3D 00-09 00-6D 08-00 00-00 80-62 1E-6D 01-00 00-08>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <48-65 6C-6C 6F-0A 00-00 E0-01 00-00 00-00 00-00 08-00 00-00 00-00 00-06 53-47 56-73 62-47 38-4B 00-EE DE-02 01-00 00-00 50-62 1E-6D 01-00 00-08>
+13/40 Test: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <48-65 6C-6C 6F-0A 00-00 E0-01 00-00 00-00 00-00 08-00 00-00 00-00 00-06 53-47 56-73 62-47 38-4B 00-EE DE-02 01-00 00-00 50-62 1E-6D 01-00 00-08>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Decoding/2" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <48-65 6C-6C 6F-0A 00-00 E0-01 00-00 00-00 00-00 08-00 00-00 00-00 00-06 53-47 56-73 62-47 38-4B 00-EE DE-02 01-00 00-00 50-62 1E-6D 01-00 00-08>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Decoding/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Decoding/2
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Decoding/2 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <48-65 6C-6C 6F-0A 00-00 E0-01 00-00 00-00 00-00 08-00 00-00 00-00 00-06 53-47 56-73 62-47 38-4B 00-EE DE-02 01-00 00-00 50-62 1E-6D 01-00 00-08>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <48-65 6C-6C 6F-0A 00-00 E0-01 00-00 00-00 00-00 08-00 00-00 00-00 00-06 53-47 56-73 62-47 38-4B 00-EE DE-02 01-00 00-00 50-62 1E-6D 01-00 00-08>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 01-00 00-00 D0-EE DE-02 01-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-3D 00-08 DF-02 01-00 00-10>
+14/40 Test: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 01-00 00-00 D0-EE DE-02 01-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-3D 00-08 DF-02 01-00 00-10>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Decoding/3" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 01-00 00-00 D0-EE DE-02 01-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-3D 00-08 DF-02 01-00 00-10>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Decoding/3
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Decoding/3
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Decoding/3 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 01-00 00-00 D0-EE DE-02 01-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-3D 00-08 DF-02 01-00 00-10>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 01-00 00-00 D0-EE DE-02 01-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-3D 00-08 DF-02 01-00 00-10>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <10-EC DE-02 01-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 90-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>
+15/40 Test: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <10-EC DE-02 01-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 90-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Decoding/4" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <10-EC DE-02 01-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 90-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Decoding/4
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Decoding/4
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Decoding/4 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <10-EC DE-02 01-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 90-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <10-EC DE-02 01-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 90-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <90-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 40-00 00-9A 0C-00 00-00 34-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>
+16/40 Test: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <90-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 40-00 00-9A 0C-00 00-00 34-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Decoding/5" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <90-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 40-00 00-9A 0C-00 00-00 34-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Decoding/5
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Decoding/5
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Decoding/5 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <90-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 40-00 00-9A 0C-00 00-00 34-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <90-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 40-00 00-9A 0C-00 00-00 34-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <40-01 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 80-C1 00-9A 0C-00 00-00 68-01 00-00 00-00 00-00 70-01 00-00 00-00 00-80>
+17/40 Test: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <40-01 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 80-C1 00-9A 0C-00 00-00 68-01 00-00 00-00 00-00 70-01 00-00 00-00 00-80>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Decoding/6" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <40-01 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 80-C1 00-9A 0C-00 00-00 68-01 00-00 00-00 00-00 70-01 00-00 00-00 00-80>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Decoding/6
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Decoding/6
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Decoding/6 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <40-01 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 80-C1 00-9A 0C-00 00-00 68-01 00-00 00-00 00-00 70-01 00-00 00-00 00-80>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <40-01 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 80-C1 00-9A 0C-00 00-00 68-01 00-00 00-00 00-00 70-01 00-00 00-00 00-80>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-00 40-61 1E-6D 01-00 00-00 00-C0 DE-02 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 3D-3D 00-00 00-00 ED-02 00-00 00-00 00-0C>
+18/40 Test: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-00 40-61 1E-6D 01-00 00-00 00-C0 DE-02 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 3D-3D 00-00 00-00 ED-02 00-00 00-00 00-0C>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Decoding/7" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-00 40-61 1E-6D 01-00 00-00 00-C0 DE-02 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 3D-3D 00-00 00-00 ED-02 00-00 00-00 00-0C>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Decoding/7
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Decoding/7
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Decoding/7 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-00 40-61 1E-6D 01-00 00-00 00-C0 DE-02 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 3D-3D 00-00 00-00 ED-02 00-00 00-00 00-0C>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-00 40-61 1E-6D 01-00 00-00 00-C0 DE-02 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 3D-3D 00-00 00-00 ED-02 00-00 00-00 00-0C>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-6F 00-EB DE-02 01-00 00-00 03-00 00-00 00-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-3D 00-00 00-00 80-61 1E-6D 01-00 00-0C>
+19/40 Test: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-6F 00-EB DE-02 01-00 00-00 03-00 00-00 00-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-3D 00-00 00-00 80-61 1E-6D 01-00 00-0C>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Decoding/8" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-6F 00-EB DE-02 01-00 00-00 03-00 00-00 00-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-3D 00-00 00-00 80-61 1E-6D 01-00 00-0C>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Decoding/8
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Decoding/8
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Decoding/8 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-6F 00-EB DE-02 01-00 00-00 03-00 00-00 00-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-3D 00-00 00-00 80-61 1E-6D 01-00 00-0C>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-6F 00-EB DE-02 01-00 00-00 03-00 00-00 00-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-3D 00-00 00-00 80-61 1E-6D 01-00 00-0C>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/40 Testing: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 1E-6D 01-00 00-00 A0-E1 C9-02 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 38-E1 DE-02 01-00 00-0C>
+20/40 Test: Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 1E-6D 01-00 00-00 A0-E1 C9-02 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 38-E1 DE-02 01-00 00-0C>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64Tests/Base64CodingTestFixture.Base64Decoding/9" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 1E-6D 01-00 00-00 A0-E1 C9-02 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 38-E1 DE-02 01-00 00-0C>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64Tests/Base64CodingTestFixture.Base64Decoding/9
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64Tests/Base64CodingTestFixture
+[ RUN      ] Base64Tests/Base64CodingTestFixture.Base64Decoding/9
+[       OK ] Base64Tests/Base64CodingTestFixture.Base64Decoding/9 (0 ms)
+[----------] 1 test from Base64Tests/Base64CodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 1E-6D 01-00 00-00 A0-E1 C9-02 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 38-E1 DE-02 01-00 00-0C>" end time: Jan 05 00:14 MSK
+"Base64Tests/Base64CodingTestFixture.Base64Decoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 1E-6D 01-00 00-00 A0-E1 C9-02 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 38-E1 DE-02 01-00 00-0C>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/40 Testing: Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-00 B0-FA DE-02 01-00 00-00 D7-63 1E-6D 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 00-02 01-00 00-00 00-64 1E-6D 01-00 00-0A>
+21/40 Test: Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-00 B0-FA DE-02 01-00 00-00 D7-63 1E-6D 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 00-02 01-00 00-00 00-64 1E-6D 01-00 00-0A>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/0" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-00 B0-FA DE-02 01-00 00-00 D7-63 1E-6D 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 00-02 01-00 00-00 00-64 1E-6D 01-00 00-0A>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64NoPaddingTests/Base64NoPaddingCodingTestFixture
+[ RUN      ] Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/0
+[       OK ] Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/0 (0 ms)
+[----------] 1 test from Base64NoPaddingTests/Base64NoPaddingCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-00 B0-FA DE-02 01-00 00-00 D7-63 1E-6D 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 00-02 01-00 00-00 00-64 1E-6D 01-00 00-0A>" end time: Jan 05 00:14 MSK
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-00 B0-FA DE-02 01-00 00-00 D7-63 1E-6D 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 00-02 01-00 00-00 00-64 1E-6D 01-00 00-0A>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/40 Testing: Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-6F 00-63 1E-6D 01-00 00-00 78-34 C2-02 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-00 00-00 00-00 B0-FA DE-02 01-00 00-0B>
+22/40 Test: Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-6F 00-63 1E-6D 01-00 00-00 78-34 C2-02 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-00 00-00 00-00 B0-FA DE-02 01-00 00-0B>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/1" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-6F 00-63 1E-6D 01-00 00-00 78-34 C2-02 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-00 00-00 00-00 B0-FA DE-02 01-00 00-0B>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64NoPaddingTests/Base64NoPaddingCodingTestFixture
+[ RUN      ] Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/1
+[       OK ] Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/1 (0 ms)
+[----------] 1 test from Base64NoPaddingTests/Base64NoPaddingCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-6F 00-63 1E-6D 01-00 00-00 78-34 C2-02 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-00 00-00 00-00 B0-FA DE-02 01-00 00-0B>" end time: Jan 05 00:14 MSK
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-6F 00-63 1E-6D 01-00 00-00 78-34 C2-02 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-00 00-00 00-00 B0-FA DE-02 01-00 00-0B>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/40 Testing: Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 00-6D 08-00 00-00 D7-63 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 01-00 00-00 00-00 00-0C>
+23/40 Test: Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 00-6D 08-00 00-00 D7-63 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 01-00 00-00 00-00 00-0C>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/2" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 00-6D 08-00 00-00 D7-63 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 01-00 00-00 00-00 00-0C>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64NoPaddingTests/Base64NoPaddingCodingTestFixture
+[ RUN      ] Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/2
+[       OK ] Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/2 (0 ms)
+[----------] 1 test from Base64NoPaddingTests/Base64NoPaddingCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 00-6D 08-00 00-00 D7-63 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 01-00 00-00 00-00 00-0C>" end time: Jan 05 00:14 MSK
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingEncoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 00-6D 08-00 00-00 D7-63 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 01-00 00-00 00-00 00-0C>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/40 Testing: Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-00 B0-FA DE-02 01-00 00-00 D7-63 1E-6D 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 00-02 01-00 00-00 00-64 1E-6D 01-00 00-0A>
+24/40 Test: Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-00 B0-FA DE-02 01-00 00-00 D7-63 1E-6D 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 00-02 01-00 00-00 00-64 1E-6D 01-00 00-0A>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/0" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-00 B0-FA DE-02 01-00 00-00 D7-63 1E-6D 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 00-02 01-00 00-00 00-64 1E-6D 01-00 00-0A>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64NoPaddingTests/Base64NoPaddingCodingTestFixture
+[ RUN      ] Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/0
+[       OK ] Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/0 (0 ms)
+[----------] 1 test from Base64NoPaddingTests/Base64NoPaddingCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-00 B0-FA DE-02 01-00 00-00 D7-63 1E-6D 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 00-02 01-00 00-00 00-64 1E-6D 01-00 00-0A>" end time: Jan 05 00:14 MSK
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-00 B0-FA DE-02 01-00 00-00 D7-63 1E-6D 01-00 00-07 62-47 6C-6E 61-48 51-67 64-77 00-02 01-00 00-00 00-64 1E-6D 01-00 00-0A>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/40 Testing: Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-6F 00-63 1E-6D 01-00 00-00 78-34 C2-02 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-00 00-00 00-00 B0-FA DE-02 01-00 00-0B>
+25/40 Test: Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-6F 00-63 1E-6D 01-00 00-00 78-34 C2-02 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-00 00-00 00-00 B0-FA DE-02 01-00 00-0B>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/1" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-6F 00-63 1E-6D 01-00 00-00 78-34 C2-02 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-00 00-00 00-00 B0-FA DE-02 01-00 00-0B>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64NoPaddingTests/Base64NoPaddingCodingTestFixture
+[ RUN      ] Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/1
+[       OK ] Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/1 (0 ms)
+[----------] 1 test from Base64NoPaddingTests/Base64NoPaddingCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-6F 00-63 1E-6D 01-00 00-00 78-34 C2-02 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-00 00-00 00-00 B0-FA DE-02 01-00 00-0B>" end time: Jan 05 00:14 MSK
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-6F 00-63 1E-6D 01-00 00-00 78-34 C2-02 01-00 00-08 62-47 6C-6E 61-48 51-67 64-32 38-00 00-00 00-00 B0-FA DE-02 01-00 00-0B>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/40 Testing: Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 00-6D 08-00 00-00 D7-63 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 01-00 00-00 00-00 00-0C>
+26/40 Test: Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 00-6D 08-00 00-00 D7-63 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 01-00 00-00 00-00 00-0C>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/2" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 00-6D 08-00 00-00 D7-63 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 01-00 00-00 00-00 00-0C>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64NoPaddingTests/Base64NoPaddingCodingTestFixture
+[ RUN      ] Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/2
+[       OK ] Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/2 (0 ms)
+[----------] 1 test from Base64NoPaddingTests/Base64NoPaddingCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 00-6D 08-00 00-00 D7-63 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 01-00 00-00 00-00 00-0C>" end time: Jan 05 00:14 MSK
+"Base64NoPaddingTests/Base64NoPaddingCodingTestFixture.Base64NoPaddingDecoding/48-byte object <6C-69 67-68 74-20 77-6F 72-00 00-6D 08-00 00-00 D7-63 1E-6D 01-00 00-09 62-47 6C-6E 61-48 51-67 64-32 39-79 00-00 00-00 01-00 00-00 00-00 00-0C>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-45 DF-07 02-00 00-00 F0-FF FF-FF FF-FF FF-FF 30-4E B4-07 02-00 00-00 00-0E DF-07 02-00 00-00 60-40 B4-07 02-00 00-00 40-63 1E-6D 01-00 00-00>
+27/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-45 DF-07 02-00 00-00 F0-FF FF-FF FF-FF FF-FF 30-4E B4-07 02-00 00-00 00-0E DF-07 02-00 00-00 60-40 B4-07 02-00 00-00 40-63 1E-6D 01-00 00-00>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/0" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-45 DF-07 02-00 00-00 F0-FF FF-FF FF-FF FF-FF 30-4E B4-07 02-00 00-00 00-0E DF-07 02-00 00-00 60-40 B4-07 02-00 00-00 40-63 1E-6D 01-00 00-00>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/0
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/0 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-45 DF-07 02-00 00-00 F0-FF FF-FF FF-FF FF-FF 30-4E B4-07 02-00 00-00 00-0E DF-07 02-00 00-00 60-40 B4-07 02-00 00-00 40-63 1E-6D 01-00 00-00>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-45 DF-07 02-00 00-00 F0-FF FF-FF FF-FF FF-FF 30-4E B4-07 02-00 00-00 00-0E DF-07 02-00 00-00 60-40 B4-07 02-00 00-00 40-63 1E-6D 01-00 00-00>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <48-65 6C-6C 6F-00 00-00 2C-00 00-00 00-00 00-00 1C-00 00-00 00-00 00-05 53-47 56-73 62-47 38-00 00-00 00-00 00-00 00-00 30-45 DF-07 02-00 00-07>
+28/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <48-65 6C-6C 6F-00 00-00 2C-00 00-00 00-00 00-00 1C-00 00-00 00-00 00-05 53-47 56-73 62-47 38-00 00-00 00-00 00-00 00-00 30-45 DF-07 02-00 00-07>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/1" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <48-65 6C-6C 6F-00 00-00 2C-00 00-00 00-00 00-00 1C-00 00-00 00-00 00-05 53-47 56-73 62-47 38-00 00-00 00-00 00-00 00-00 30-45 DF-07 02-00 00-07>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/1
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/1 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <48-65 6C-6C 6F-00 00-00 2C-00 00-00 00-00 00-00 1C-00 00-00 00-00 00-05 53-47 56-73 62-47 38-00 00-00 00-00 00-00 00-00 30-45 DF-07 02-00 00-07>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <48-65 6C-6C 6F-00 00-00 2C-00 00-00 00-00 00-00 1C-00 00-00 00-00 00-05 53-47 56-73 62-47 38-00 00-00 00-00 00-00 00-00 30-45 DF-07 02-00 00-07>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <48-65 6C-6C 6F-0A 00-00 AB-03 00-00 00-00 00-00 00-C0 DD-02 01-00 00-06 53-47 56-73 62-47 38-4B 00-67 CE-9A 01-00 00-00 E0-62 1E-6D 01-00 00-08>
+29/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <48-65 6C-6C 6F-0A 00-00 AB-03 00-00 00-00 00-00 00-C0 DD-02 01-00 00-06 53-47 56-73 62-47 38-4B 00-67 CE-9A 01-00 00-00 E0-62 1E-6D 01-00 00-08>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/2" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <48-65 6C-6C 6F-0A 00-00 AB-03 00-00 00-00 00-00 00-C0 DD-02 01-00 00-06 53-47 56-73 62-47 38-4B 00-67 CE-9A 01-00 00-00 E0-62 1E-6D 01-00 00-08>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/2
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/2 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <48-65 6C-6C 6F-0A 00-00 AB-03 00-00 00-00 00-00 00-C0 DD-02 01-00 00-06 53-47 56-73 62-47 38-4B 00-67 CE-9A 01-00 00-00 E0-62 1E-6D 01-00 00-08>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <48-65 6C-6C 6F-0A 00-00 AB-03 00-00 00-00 00-00 00-C0 DD-02 01-00 00-06 53-47 56-73 62-47 38-4B 00-67 CE-9A 01-00 00-00 E0-62 1E-6D 01-00 00-08>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 08-00 00-00 03-00 00-00 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-00 B0-FA DE-02 01-00 00-0F>
+30/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 08-00 00-00 03-00 00-00 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-00 B0-FA DE-02 01-00 00-0F>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/3" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 08-00 00-00 03-00 00-00 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-00 B0-FA DE-02 01-00 00-0F>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/3
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/3
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/3 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 08-00 00-00 03-00 00-00 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-00 B0-FA DE-02 01-00 00-0F>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 08-00 00-00 03-00 00-00 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-00 B0-FA DE-02 01-00 00-0F>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-80 01-9A 0C-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 30-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>
+31/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-80 01-9A 0C-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 30-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/4" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-80 01-9A 0C-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 30-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/4
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/4
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/4 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-80 01-9A 0C-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 30-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-80 01-9A 0C-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 30-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <30-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 00-00 00-9A 0C-00 00-00 32-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>
+32/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <30-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 00-00 00-9A 0C-00 00-00 32-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/5" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <30-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 00-00 00-9A 0C-00 00-00 32-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/5
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/5
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/5 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <30-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 00-00 00-9A 0C-00 00-00 32-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <30-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 00-00 00-9A 0C-00 00-00 32-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-00 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 00-C0 00-9A 0C-00 00-00 67-01 00-00 00-00 00-00 68-01 00-00 00-00 00-80>
+33/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-00 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 00-C0 00-9A 0C-00 00-00 67-01 00-00 00-00 00-00 68-01 00-00 00-00 00-80>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/6" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-00 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 00-C0 00-9A 0C-00 00-00 67-01 00-00 00-00 00-00 68-01 00-00 00-00 00-80>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/6
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/6
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/6 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-00 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 00-C0 00-9A 0C-00 00-00 67-01 00-00 00-00 00-00 68-01 00-00 00-00 00-80>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLEncoding/48-byte object <00-00 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 00-C0 00-9A 0C-00 00-00 67-01 00-00 00-00 00-00 68-01 00-00 00-00 00-80>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <00-45 DF-07 02-00 00-00 F0-FF FF-FF FF-FF FF-FF 30-4E B4-07 02-00 00-00 00-0E DF-07 02-00 00-00 60-40 B4-07 02-00 00-00 40-63 1E-6D 01-00 00-00>
+34/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <00-45 DF-07 02-00 00-00 F0-FF FF-FF FF-FF FF-FF 30-4E B4-07 02-00 00-00 00-0E DF-07 02-00 00-00 60-40 B4-07 02-00 00-00 40-63 1E-6D 01-00 00-00>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/0" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <00-45 DF-07 02-00 00-00 F0-FF FF-FF FF-FF FF-FF 30-4E B4-07 02-00 00-00 00-0E DF-07 02-00 00-00 60-40 B4-07 02-00 00-00 40-63 1E-6D 01-00 00-00>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/0
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/0 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <00-45 DF-07 02-00 00-00 F0-FF FF-FF FF-FF FF-FF 30-4E B4-07 02-00 00-00 00-0E DF-07 02-00 00-00 60-40 B4-07 02-00 00-00 40-63 1E-6D 01-00 00-00>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <00-45 DF-07 02-00 00-00 F0-FF FF-FF FF-FF FF-FF 30-4E B4-07 02-00 00-00 00-0E DF-07 02-00 00-00 60-40 B4-07 02-00 00-00 40-63 1E-6D 01-00 00-00>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <48-65 6C-6C 6F-00 00-00 2C-00 00-00 00-00 00-00 1C-00 00-00 00-00 00-05 53-47 56-73 62-47 38-00 00-00 00-00 00-00 00-00 30-45 DF-07 02-00 00-07>
+35/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <48-65 6C-6C 6F-00 00-00 2C-00 00-00 00-00 00-00 1C-00 00-00 00-00 00-05 53-47 56-73 62-47 38-00 00-00 00-00 00-00 00-00 30-45 DF-07 02-00 00-07>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/1" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <48-65 6C-6C 6F-00 00-00 2C-00 00-00 00-00 00-00 1C-00 00-00 00-00 00-05 53-47 56-73 62-47 38-00 00-00 00-00 00-00 00-00 30-45 DF-07 02-00 00-07>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/1
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/1 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <48-65 6C-6C 6F-00 00-00 2C-00 00-00 00-00 00-00 1C-00 00-00 00-00 00-05 53-47 56-73 62-47 38-00 00-00 00-00 00-00 00-00 30-45 DF-07 02-00 00-07>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <48-65 6C-6C 6F-00 00-00 2C-00 00-00 00-00 00-00 1C-00 00-00 00-00 00-05 53-47 56-73 62-47 38-00 00-00 00-00 00-00 00-00 30-45 DF-07 02-00 00-07>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <48-65 6C-6C 6F-0A 00-00 AB-03 00-00 00-00 00-00 00-C0 DD-02 01-00 00-06 53-47 56-73 62-47 38-4B 00-67 CE-9A 01-00 00-00 E0-62 1E-6D 01-00 00-08>
+36/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <48-65 6C-6C 6F-0A 00-00 AB-03 00-00 00-00 00-00 00-C0 DD-02 01-00 00-06 53-47 56-73 62-47 38-4B 00-67 CE-9A 01-00 00-00 E0-62 1E-6D 01-00 00-08>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/2" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <48-65 6C-6C 6F-0A 00-00 AB-03 00-00 00-00 00-00 00-C0 DD-02 01-00 00-06 53-47 56-73 62-47 38-4B 00-67 CE-9A 01-00 00-00 E0-62 1E-6D 01-00 00-08>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/2
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/2 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <48-65 6C-6C 6F-0A 00-00 AB-03 00-00 00-00 00-00 00-C0 DD-02 01-00 00-06 53-47 56-73 62-47 38-4B 00-67 CE-9A 01-00 00-00 E0-62 1E-6D 01-00 00-08>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <48-65 6C-6C 6F-0A 00-00 AB-03 00-00 00-00 00-00 00-C0 DD-02 01-00 00-06 53-47 56-73 62-47 38-4B 00-67 CE-9A 01-00 00-00 E0-62 1E-6D 01-00 00-08>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 00-00 00-00 07-00 00-00 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-00 B0-FA DE-02 01-00 00-0F>
+37/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 00-00 00-00 07-00 00-00 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-00 B0-FA DE-02 01-00 00-0F>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/3" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 00-00 00-00 07-00 00-00 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-00 B0-FA DE-02 01-00 00-0F>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/3
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/3
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/3 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 00-00 00-00 07-00 00-00 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-00 B0-FA DE-02 01-00 00-0F>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <4C-6F 72-65 6D-20 49-70 73-75 6D-00 00-00 00-00 07-00 00-00 00-00 00-0B 54-47 39-79 5A-57 30-67 53-58 42-7A 64-57 30-00 B0-FA DE-02 01-00 00-0F>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <20-80 01-9A 0C-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 90-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>
+38/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <20-80 01-9A 0C-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 90-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/4" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <20-80 01-9A 0C-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 90-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/4
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/4
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/4 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <20-80 01-9A 0C-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 90-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <20-80 01-9A 0C-00 00-00 1E-00 00-00 00-00 00-00 20-00 00-00 00-00 00-80 90-40 00-9A 0C-00 00-00 28-00 00-00 00-00 00-00 30-00 00-00 00-00 00-80>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <90-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 40-00 00-9A 0C-00 00-00 32-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>
+39/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <90-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 40-00 00-9A 0C-00 00-00 32-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/5" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <90-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 40-00 00-9A 0C-00 00-00 32-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/5
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/5
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/5 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <90-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 40-00 00-9A 0C-00 00-00 32-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <90-40 00-9A 0C-00 00-00 25-00 00-00 00-00 00-00 28-00 00-00 00-00 00-80 40-00 00-9A 0C-00 00-00 32-00 00-00 00-00 00-00 38-00 00-00 00-00 00-80>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/40 Testing: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <40-01 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 80-C1 00-9A 0C-00 00-00 67-01 00-00 00-00 00-00 68-01 00-00 00-00 00-80>
+40/40 Test: Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <40-01 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 80-C1 00-9A 0C-00 00-00 67-01 00-00 00-00 00-00 68-01 00-00 00-00 00-80>
+Command: "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut" "--gtest_filter=Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/6" "--gtest_also_run_disabled_tests"
+Directory: /Users/konstantimp/Code/KIMP/kbase/build/tests
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <40-01 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 80-C1 00-9A 0C-00 00-00 67-01 00-00 00-00 00-00 68-01 00-00 00-00 00-80>" start time: Jan 05 00:14 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/6
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture
+[ RUN      ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/6
+[       OK ] Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/6 (0 ms)
+[----------] 1 test from Base64URLTests/Base64URLCodingTestFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <40-01 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 80-C1 00-9A 0C-00 00-00 67-01 00-00 00-00 00-00 68-01 00-00 00-00 00-80>" end time: Jan 05 00:14 MSK
+"Base64URLTests/Base64URLCodingTestFixture.Base64URLDecoding/48-byte object <40-01 01-9A 0C-00 00-00 0D-01 00-00 00-00 00-00 10-01 00-00 00-00 00-80 80-C1 00-9A 0C-00 00-00 67-01 00-00 00-00 00-00 68-01 00-00 00-00 00-80>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jan 05 00:14 MSK

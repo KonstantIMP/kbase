@@ -1,0 +1,21 @@
+# ninja log v7
+1	11	1767559101395013136	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	d1130df7dbeb2094
+1	11	1767559101395013136	/Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	d1130df7dbeb2094
+11	1534	1767559102917923067	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	b1cb65ff3f63d066
+11	1534	1767559102917923067	/Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	b1cb65ff3f63d066
+1534	1544	1767559102928431049	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	3c1704b2608dbdef
+1534	1544	1767559102928431049	/Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	3c1704b2608dbdef
+1544	1554	1767559102938330782	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	acbf75e69279aac
+1544	1554	1767559102938330782	/Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	acbf75e69279aac
+1554	1564	1767559102948170557	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	3126360d3ef81ded
+1554	1564	1767559102948170557	/Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	3126360d3ef81ded
+1564	1574	1767559102957510416	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	a0f55a224bb9f11d
+1564	1574	1767559102957510416	/Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	a0f55a224bb9f11d
+1574	1583	1767559102966941733	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	81cffde0e66475c7
+1574	1583	1767559102966941733	/Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	81cffde0e66475c7
+1583	1592	1767559102976029509	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	d989aa851e86fd13
+1583	1592	1767559102976029509	/Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	d989aa851e86fd13
+1592	1606	1767559102989824819	CMakeFiles/googletest-populate-complete	3156e9175bdc53db
+1592	1606	1767559102989824819	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	3156e9175bdc53db
+1592	1606	1767559102989824819	/Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	3156e9175bdc53db
+1592	1606	1767559102989824819	/Users/konstantimp/Code/KIMP/kbase/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	3156e9175bdc53db
