@@ -11,3 +11,4 @@ struct Coding {
 };
 
 class CodingTestFixture : public ::testing::TestWithParam<Coding> {};
+

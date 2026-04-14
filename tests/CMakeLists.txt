@@ -13,16 +13,15 @@ FetchContent_MakeAvailable(googletest)
 
 include(GoogleTest)
 
-set(KDEMANGLE_UNIT_TESTS)
-list(APPEND KDEMANGLE_UNIT_TESTS "base64_ut")
-# list(APPEND KDEMANGLE_UNIT_TESTS "functional_demangle_ut")
-# list(APPEND KDEMANGLE_UNIT_TESTS "primitives_demangle_ut")
-# list(APPEND KDEMANGLE_UNIT_TESTS "stl_demangle_ut")
+set(KBASE_UNIT_TESTS)
+list(APPEND KBASE_UNIT_TESTS "base32_ut")
+list(APPEND KBASE_UNIT_TESTS "base64_ut")
 
-foreach(UT ${KDEMANGLE_UNIT_TESTS})
+foreach(UT ${KBASE_UNIT_TESTS})
     add_executable(${UT} ${UT}.cpp)
     target_link_libraries(${UT} ${PROJECT_NAME})
     target_link_libraries(${UT} GTest::gtest_main)
 
     gtest_discover_tests(${UT})
 endforeach()
+
