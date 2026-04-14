@@ -14,6 +14,7 @@ FetchContent_MakeAvailable(googletest)
 include(GoogleTest)
 
 set(KBASE_UNIT_TESTS)
+list(APPEND KBASE_UNIT_TESTS "base16_ut")
 list(APPEND KBASE_UNIT_TESTS "base32_ut")
 list(APPEND KBASE_UNIT_TESTS "base64_ut")
 
