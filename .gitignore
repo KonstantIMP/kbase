@@ -1,0 +1,15 @@
+# Build directories
+build/
+builddir/
+
+# clangd cache
+.cache/
+
+# Local VS Code settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+.vs/

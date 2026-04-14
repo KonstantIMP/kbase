@@ -1,5 +1,0 @@
-if(EXISTS "/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut[1]_tests.cmake")
-  include("/Users/konstantimp/Code/KIMP/kbase/build/tests/base64_ut[1]_tests.cmake")
-else()
-  add_test(base64_ut_NOT_BUILT base64_ut_NOT_BUILT)
-endif()
